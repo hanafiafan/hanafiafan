@@ -1,17 +1,17 @@
 {
   "username": "hanafiafan",
-  "generated_at": "2026-12-12T22:03:24Z",
+  "generated_at": "2026-12-13T21:25:37Z",
   "range": {
-    "start": "2025-12-07",
-    "end": "2026-12-12"
+    "start": "2025-12-14",
+    "end": "2026-12-13"
   },
-  "total_contributions": 4001,
-  "active_days": 253,
-  "avg_per_active_day": 15.8,
+  "total_contributions": 3998,
+  "active_days": 252,
+  "avg_per_active_day": 15.9,
   "current_streak": {
-    "length": 36,
+    "length": 38,
     "start": "2026-11-06",
-    "end": "2026-12-11"
+    "end": "2026-12-13"
   },
   "longest_streak": {
     "length": 92,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 8
+      "total": 3
     },
     {
       "month": "2026-01",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 263
+      "total": 265
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 2
-    },
-    {
-      "date": "2025-12-09",
-      "count": 2
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 1
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0
@@ -1559,7 +1531,11 @@
     },
     {
       "date": "2026-12-12",
-      "count": 0
+      "count": 1
+    },
+    {
+      "date": "2026-12-13",
+      "count": 1
     }
   ]
 }
